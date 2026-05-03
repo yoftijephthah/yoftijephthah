@@ -88,7 +88,7 @@ Hi it's Yoftahe Ayiso 👋
 <p align="center">
 ✨ Made with passion & code ✨
 </p>
-## Hi there 👋
+
 
 <!--
 **yoftijephthah/yoftijephthah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
