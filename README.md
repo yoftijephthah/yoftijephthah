@@ -14,7 +14,7 @@ Hi it's Yoftahe Ayiso 👋
 
 ## 👨‍💻 About Me
 
-- 🇪🇹 I’m **Yoftahe Ayiso**, a developer from Ethiopia  
+-  I’m **Yoftahe Ayiso**, a developer from Ethiopia 🇪🇹 
 - 🎓 Student @ **Dire Dawa University (IT)**  
 - 💻 Full Stack Developer  
 - 🎨 Graphic Designer  
